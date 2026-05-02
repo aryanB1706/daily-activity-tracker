@@ -46,7 +46,7 @@ lib/
 
 ## Screenshots
 
-> Add screenshots of the completed app below.
+
 
 | Login | Dashboard | History |
 | --- | --- | --- |
